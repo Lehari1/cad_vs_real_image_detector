@@ -1,0 +1,583 @@
+{
+  "sample_id": "TestCase2",
+  "method": "ensemble",
+  "real_image": "C:\\Users\\hp\\Downloads\\expertz\\AI_sample_CAD-20261204T163326Z-1-001\\AI_sample_CAD\\TestCase2\\BG_00.png",
+  "cad_image": "C:\\Users\\hp\\Downloads\\expertz\\AI_sample_CAD-20261204T163326Z-1-001\\AI_sample_CAD\\TestCase2\\FG_00.png",
+  "mask_image": "C:\\Users\\hp\\Downloads\\expertz\\AI_sample_CAD-20261204T163326Z-1-001\\AI_sample_CAD\\TestCase2\\Mask_00_00.bmp",
+  "alignment": {
+    "method_used": "identity (already aligned)",
+    "edge_recall_before": 0.754,
+    "edge_recall_after": 0.754,
+    "inliers": 0,
+    "notes": "feature homography rejected (inliers=0); gradient_ecc edge_recall=0.704 did not beat 0.754"
+  },
+  "counts": {
+    "total_parts": 32,
+    "visible_parts": 8,
+    "present": 6,
+    "absent": 2,
+    "occluded": 24
+  },
+  "parts": [
+    {
+      "name": "Side cover 2",
+      "stencil_value": 1,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Side cover-1",
+      "stencil_value": 2,
+      "raw_area": 543870,
+      "cleaned_area": 543868,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1038,
+        622,
+        1915,
+        1320
+      ],
+      "label": "PRESENT",
+      "final_score": 0.6212,
+      "confidence": 0.6286,
+      "classical": {
+        "edge_recall": 0.9122,
+        "grad_corr": 0.4951,
+        "ssim": 0.0082,
+        "fg_contrast": 0.6202,
+        "hist_sim": 0.2357,
+        "score": 0.6654
+      },
+      "deep": {
+        "pooled_cosine": 0.5744,
+        "spatial_cosine": 0.5308,
+        "part_vs_bg_cosine": 0.8108,
+        "score": 0.5548,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Large_washer-2",
+      "stencil_value": 3,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Large_washer-3",
+      "stencil_value": 4,
+      "raw_area": 40,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Large_washer-4",
+      "stencil_value": 5,
+      "raw_area": 37,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Large_washer-5",
+      "stencil_value": 6,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Large_washer-1",
+      "stencil_value": 7,
+      "raw_area": 58,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Small_Washer_2",
+      "stencil_value": 8,
+      "raw_area": 1513,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Small_Washer_1",
+      "stencil_value": 9,
+      "raw_area": 1000,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M10_5",
+      "stencil_value": 10,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M10_4",
+      "stencil_value": 11,
+      "raw_area": 24,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M10_3",
+      "stencil_value": 12,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M10_2",
+      "stencil_value": 13,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M10_1",
+      "stencil_value": 14,
+      "raw_area": 60,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M10_5",
+      "stencil_value": 15,
+      "raw_area": 4292,
+      "cleaned_area": 4079,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        548,
+        1332,
+        585,
+        1468
+      ],
+      "label": "PRESENT",
+      "final_score": 0.533,
+      "confidence": 0.5422,
+      "classical": {
+        "edge_recall": 0.7229,
+        "grad_corr": 0.0754,
+        "ssim": 0.0059,
+        "fg_contrast": 0.9856,
+        "hist_sim": 0.4268,
+        "score": 0.5874
+      },
+      "deep": {
+        "pooled_cosine": 0.5126,
+        "spatial_cosine": 0.3767,
+        "part_vs_bg_cosine": 0.771,
+        "score": 0.4514,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Bolts_M10_4",
+      "stencil_value": 16,
+      "raw_area": 1746,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M10_3",
+      "stencil_value": 17,
+      "raw_area": 787,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M10_2",
+      "stencil_value": 18,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M10_1",
+      "stencil_value": 19,
+      "raw_area": 4752,
+      "cleaned_area": 4714,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        505,
+        413,
+        546,
+        559
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5333,
+      "confidence": 0.5425,
+      "classical": {
+        "edge_recall": 0.8329,
+        "grad_corr": 0.1616,
+        "ssim": 0.0475,
+        "fg_contrast": 0.5808,
+        "hist_sim": 0.1956,
+        "score": 0.5571
+      },
+      "deep": {
+        "pooled_cosine": 0.5464,
+        "spatial_cosine": 0.438,
+        "part_vs_bg_cosine": 0.6446,
+        "score": 0.4976,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Nuts_M8_6",
+      "stencil_value": 20,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M8_5",
+      "stencil_value": 21,
+      "raw_area": 66,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M8_4",
+      "stencil_value": 22,
+      "raw_area": 122,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M8_3",
+      "stencil_value": 23,
+      "raw_area": 129,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M8_2",
+      "stencil_value": 24,
+      "raw_area": 2267,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Nuts_M8_1",
+      "stencil_value": 25,
+      "raw_area": 30,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M8_6",
+      "stencil_value": 26,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M8_5",
+      "stencil_value": 27,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "Bolts_M8_4",
+      "stencil_value": 28,
+      "raw_area": 11937,
+      "cleaned_area": 11897,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1080,
+        1168,
+        1196,
+        1301
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5282,
+      "confidence": 0.5374,
+      "classical": {
+        "edge_recall": 0.9157,
+        "grad_corr": 0.0855,
+        "ssim": 0.0559,
+        "fg_contrast": 0.7251,
+        "hist_sim": 0.4981,
+        "score": 0.616
+      },
+      "deep": {
+        "pooled_cosine": 0.4378,
+        "spatial_cosine": 0.3459,
+        "part_vs_bg_cosine": 0.5794,
+        "score": 0.3964,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Bolts_M8_3",
+      "stencil_value": 29,
+      "raw_area": 11617,
+      "cleaned_area": 11580,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1753,
+        1164,
+        1872,
+        1295
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5282,
+      "confidence": 0.5374,
+      "classical": {
+        "edge_recall": 0.8355,
+        "grad_corr": 0.1139,
+        "ssim": 0.0408,
+        "fg_contrast": 0.7208,
+        "hist_sim": 0.5079,
+        "score": 0.583
+      },
+      "deep": {
+        "pooled_cosine": 0.4991,
+        "spatial_cosine": 0.3809,
+        "part_vs_bg_cosine": 0.615,
+        "score": 0.4459,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Bolts_M8_2",
+      "stencil_value": 30,
+      "raw_area": 12172,
+      "cleaned_area": 12170,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1073,
+        651,
+        1193,
+        786
+      ],
+      "label": "ABSENT",
+      "final_score": 0.3394,
+      "confidence": 0.6536,
+      "classical": {
+        "edge_recall": 0.4454,
+        "grad_corr": 0.0183,
+        "ssim": 0.0,
+        "fg_contrast": 0.3763,
+        "hist_sim": 0.5317,
+        "score": 0.2982
+      },
+      "deep": {
+        "pooled_cosine": 0.4473,
+        "spatial_cosine": 0.3452,
+        "part_vs_bg_cosine": 0.7279,
+        "score": 0.4013,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Bolts_M8_1",
+      "stencil_value": 31,
+      "raw_area": 12333,
+      "cleaned_area": 12331,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1767,
+        659,
+        1889,
+        792
+      ],
+      "label": "ABSENT",
+      "final_score": 0.3117,
+      "confidence": 0.682,
+      "classical": {
+        "edge_recall": 0.343,
+        "grad_corr": 0.0,
+        "ssim": 0.0,
+        "fg_contrast": 0.5119,
+        "hist_sim": 0.5639,
+        "score": 0.2823
+      },
+      "deep": {
+        "pooled_cosine": 0.4055,
+        "spatial_cosine": 0.2947,
+        "part_vs_bg_cosine": 0.7727,
+        "score": 0.3557,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "Box",
+      "stencil_value": 32,
+      "raw_area": 1683406,
+      "cleaned_area": 1683405,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        535,
+        288,
+        2372,
+        1611
+      ],
+      "label": "PRESENT",
+      "final_score": 0.7315,
+      "confidence": 0.7367,
+      "classical": {
+        "edge_recall": 1.0,
+        "grad_corr": 0.7258,
+        "ssim": 0.1451,
+        "fg_contrast": 0.9392,
+        "hist_sim": 0.6641,
+        "score": 0.8445
+      },
+      "deep": {
+        "pooled_cosine": 0.6075,
+        "spatial_cosine": 0.506,
+        "part_vs_bg_cosine": 0.7303,
+        "score": 0.5619,
+        "backbone": "facebook/dinov2-small"
+      }
+    }
+  ]
+}

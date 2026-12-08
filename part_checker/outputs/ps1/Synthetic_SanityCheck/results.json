@@ -1,0 +1,691 @@
+{
+  "sample_id": "Synthetic_SanityCheck",
+  "method": "ensemble",
+  "real_image": "synthetic_override",
+  "cad_image": "C:\\Users\\hp\\Downloads\\expertz\\AI_sample_CAD-20261204T163326Z-1-001\\AI_sample_CAD\\FG_00.png",
+  "mask_image": "C:\\Users\\hp\\Downloads\\expertz\\AI_sample_CAD-20261204T163326Z-1-001\\AI_sample_CAD\\Mask_00_00.bmp",
+  "alignment": {
+    "method_used": "identity (already aligned)",
+    "edge_recall_before": 0.5889,
+    "edge_recall_after": 0.5889,
+    "inliers": 0,
+    "notes": "feature homography rejected (inliers=0); gradient_ecc edge_recall=0.573 did not beat 0.589"
+  },
+  "counts": {
+    "total_parts": 32,
+    "visible_parts": 14,
+    "present": 12,
+    "absent": 2,
+    "occluded": 18
+  },
+  "parts": [
+    {
+      "name": "side_cover",
+      "stencil_value": 1,
+      "raw_area": 4333,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "box",
+      "stencil_value": 2,
+      "raw_area": 2672169,
+      "cleaned_area": 2672128,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1255,
+        193,
+        3074,
+        2120
+      ],
+      "label": "PRESENT",
+      "final_score": 0.7543,
+      "confidence": 0.7591,
+      "classical": {
+        "edge_recall": 0.8603,
+        "grad_corr": 0.6059,
+        "ssim": 0.1079,
+        "fg_contrast": 0.9053,
+        "hist_sim": 0.751,
+        "score": 0.7454
+      },
+      "deep": {
+        "pooled_cosine": 0.8354,
+        "spatial_cosine": 0.6847,
+        "part_vs_bg_cosine": 0.3474,
+        "score": 0.7676,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "slanted_plate",
+      "stencil_value": 3,
+      "raw_area": 358,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "small_washer_2",
+      "stencil_value": 4,
+      "raw_area": 700,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "small_washer_1",
+      "stencil_value": 5,
+      "raw_area": 531,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "large_washer_5",
+      "stencil_value": 6,
+      "raw_area": 14443,
+      "cleaned_area": 13900,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1518,
+        1897,
+        1751,
+        2055
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5247,
+      "confidence": 0.534,
+      "classical": {
+        "edge_recall": 0.822,
+        "grad_corr": 0.0,
+        "ssim": 0.0,
+        "fg_contrast": 0.6309,
+        "hist_sim": 0.226,
+        "score": 0.5276
+      },
+      "deep": {
+        "pooled_cosine": 0.5701,
+        "spatial_cosine": 0.4594,
+        "part_vs_bg_cosine": 0.7088,
+        "score": 0.5203,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "large_washer_4",
+      "stencil_value": 7,
+      "raw_area": 25535,
+      "cleaned_area": 25265,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1405,
+        919,
+        1689,
+        1176
+      ],
+      "label": "PRESENT",
+      "final_score": 0.6714,
+      "confidence": 0.6779,
+      "classical": {
+        "edge_recall": 0.8963,
+        "grad_corr": 0.1906,
+        "ssim": 0.0,
+        "fg_contrast": 0.8552,
+        "hist_sim": 0.2782,
+        "score": 0.6552
+      },
+      "deep": {
+        "pooled_cosine": 0.7713,
+        "spatial_cosine": 0.6035,
+        "part_vs_bg_cosine": 0.6929,
+        "score": 0.6958,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "large_washer_3",
+      "stencil_value": 8,
+      "raw_area": 12775,
+      "cleaned_area": 12519,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2553,
+        1851,
+        2782,
+        2023
+      ],
+      "label": "PRESENT",
+      "final_score": 0.6093,
+      "confidence": 0.617,
+      "classical": {
+        "edge_recall": 0.8463,
+        "grad_corr": 0.0,
+        "ssim": 0.0019,
+        "fg_contrast": 0.9114,
+        "hist_sim": 0.3268,
+        "score": 0.6089
+      },
+      "deep": {
+        "pooled_cosine": 0.6598,
+        "spatial_cosine": 0.5489,
+        "part_vs_bg_cosine": 0.7153,
+        "score": 0.6099,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "large_washer_2",
+      "stencil_value": 9,
+      "raw_area": 17200,
+      "cleaned_area": 17053,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2040,
+        1433,
+        2291,
+        1640
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5329,
+      "confidence": 0.5421,
+      "classical": {
+        "edge_recall": 0.6262,
+        "grad_corr": 0.01,
+        "ssim": 0.0,
+        "fg_contrast": 0.8135,
+        "hist_sim": 0.1865,
+        "score": 0.4871
+      },
+      "deep": {
+        "pooled_cosine": 0.6631,
+        "spatial_cosine": 0.5266,
+        "part_vs_bg_cosine": 0.7052,
+        "score": 0.6017,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "large_washer_1",
+      "stencil_value": 10,
+      "raw_area": 23418,
+      "cleaned_area": 23389,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2658,
+        879,
+        2935,
+        1134
+      ],
+      "label": "PRESENT",
+      "final_score": 0.7033,
+      "confidence": 0.7091,
+      "classical": {
+        "edge_recall": 0.8913,
+        "grad_corr": 0.3657,
+        "ssim": 0.0023,
+        "fg_contrast": 0.8304,
+        "hist_sim": 0.2644,
+        "score": 0.6821
+      },
+      "deep": {
+        "pooled_cosine": 0.7864,
+        "spatial_cosine": 0.6722,
+        "part_vs_bg_cosine": 0.7051,
+        "score": 0.7351,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "M10_nuts_5",
+      "stencil_value": 11,
+      "raw_area": 291,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M10_nuts_4",
+      "stencil_value": 12,
+      "raw_area": 211,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M10_nuts_3",
+      "stencil_value": 13,
+      "raw_area": 199,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M10_nuts_2",
+      "stencil_value": 14,
+      "raw_area": 72,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M10_nuts_1",
+      "stencil_value": 15,
+      "raw_area": 105,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M8_nuts_3",
+      "stencil_value": 16,
+      "raw_area": 6916,
+      "cleaned_area": 6476,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2577,
+        634,
+        2648,
+        745
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5991,
+      "confidence": 0.6069,
+      "classical": {
+        "edge_recall": 0.5833,
+        "grad_corr": 0.506,
+        "ssim": 0.0825,
+        "fg_contrast": 0.7651,
+        "hist_sim": 0.2685,
+        "score": 0.5632
+      },
+      "deep": {
+        "pooled_cosine": 0.7738,
+        "spatial_cosine": 0.6639,
+        "part_vs_bg_cosine": 0.9157,
+        "score": 0.6529,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "M8_nuts_6",
+      "stencil_value": 17,
+      "raw_area": 267,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M8_nuts_5",
+      "stencil_value": 18,
+      "raw_area": 114,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M8_nuts_4",
+      "stencil_value": 19,
+      "raw_area": 84,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M8_nuts_1",
+      "stencil_value": 20,
+      "raw_area": 394,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "M8_nuts_2",
+      "stencil_value": 21,
+      "raw_area": 109,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil_value": 22,
+      "raw_area": 20258,
+      "cleaned_area": 20255,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2590,
+        1884,
+        2762,
+        2042
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5401,
+      "confidence": 0.5491,
+      "classical": {
+        "edge_recall": 0.7953,
+        "grad_corr": 0.0,
+        "ssim": 0.0,
+        "fg_contrast": 0.8054,
+        "hist_sim": 0.5802,
+        "score": 0.5592
+      },
+      "deep": {
+        "pooled_cosine": 0.5642,
+        "spatial_cosine": 0.4468,
+        "part_vs_bg_cosine": 0.7479,
+        "score": 0.5114,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil_value": 23,
+      "raw_area": 24811,
+      "cleaned_area": 24809,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2080,
+        1471,
+        2259,
+        1653
+      ],
+      "label": "ABSENT",
+      "final_score": 0.2662,
+      "confidence": 0.7284,
+      "classical": {
+        "edge_recall": 0.0024,
+        "grad_corr": 0.0864,
+        "ssim": 0.0023,
+        "fg_contrast": 0.5656,
+        "hist_sim": 0.43,
+        "score": 0.16
+      },
+      "deep": {
+        "pooled_cosine": 0.4705,
+        "spatial_cosine": 0.3702,
+        "part_vs_bg_cosine": 0.7004,
+        "score": 0.4254,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil_value": 24,
+      "raw_area": 30763,
+      "cleaned_area": 30682,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2699,
+        931,
+        2916,
+        1124
+      ],
+      "label": "PRESENT",
+      "final_score": 0.6093,
+      "confidence": 0.617,
+      "classical": {
+        "edge_recall": 0.8183,
+        "grad_corr": 0.1613,
+        "ssim": 0.005,
+        "fg_contrast": 0.9045,
+        "hist_sim": 0.5285,
+        "score": 0.6271
+      },
+      "deep": {
+        "pooled_cosine": 0.6309,
+        "spatial_cosine": 0.5238,
+        "part_vs_bg_cosine": 0.6813,
+        "score": 0.5827,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil_value": 25,
+      "raw_area": 31493,
+      "cleaned_area": 31493,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1450,
+        962,
+        1641,
+        1175
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5436,
+      "confidence": 0.5526,
+      "classical": {
+        "edge_recall": 0.8285,
+        "grad_corr": 0.0,
+        "ssim": 0.0,
+        "fg_contrast": 0.7094,
+        "hist_sim": 0.5716,
+        "score": 0.5502
+      },
+      "deep": {
+        "pooled_cosine": 0.5997,
+        "spatial_cosine": 0.4533,
+        "part_vs_bg_cosine": 0.635,
+        "score": 0.5338,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil_value": 26,
+      "raw_area": 20102,
+      "cleaned_area": 20102,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1555,
+        1931,
+        1712,
+        2091
+      ],
+      "label": "PRESENT",
+      "final_score": 0.5678,
+      "confidence": 0.5763,
+      "classical": {
+        "edge_recall": 0.8631,
+        "grad_corr": 0.019,
+        "ssim": 0.0007,
+        "fg_contrast": 0.8478,
+        "hist_sim": 0.4527,
+        "score": 0.6042
+      },
+      "deep": {
+        "pooled_cosine": 0.5719,
+        "spatial_cosine": 0.4413,
+        "part_vs_bg_cosine": 0.7651,
+        "score": 0.5132,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil_value": 27,
+      "raw_area": 3107,
+      "cleaned_area": 3107,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        1244,
+        889,
+        1280,
+        1020
+      ],
+      "label": "ABSENT",
+      "final_score": 0.2455,
+      "confidence": 0.7495,
+      "classical": {
+        "edge_recall": 0.3438,
+        "grad_corr": 0.0607,
+        "ssim": 0.0107,
+        "fg_contrast": 0.1575,
+        "hist_sim": 0.1343,
+        "score": 0.2073
+      },
+      "deep": {
+        "pooled_cosine": 0.3686,
+        "spatial_cosine": 0.2696,
+        "part_vs_bg_cosine": 0.8938,
+        "score": 0.3028,
+        "backbone": "facebook/dinov2-small"
+      }
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil_value": 28,
+      "raw_area": 18,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil_value": 29,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil_value": 30,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil_value": 31,
+      "raw_area": 0,
+      "cleaned_area": 0,
+      "visible_in_cad": false,
+      "bbox_xyxy": null,
+      "label": "OCCLUDED",
+      "final_score": null,
+      "confidence": 1.0,
+      "classical": null,
+      "deep": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil_value": 32,
+      "raw_area": 5565,
+      "cleaned_area": 5553,
+      "visible_in_cad": true,
+      "bbox_xyxy": [
+        2494,
+        660,
+        2591,
+        723
+      ],
+      "label": "PRESENT",
+      "final_score": 0.7073,
+      "confidence": 0.7131,
+      "classical": {
+        "edge_recall": 0.7674,
+        "grad_corr": 0.6406,
+        "ssim": 0.0081,
+        "fg_contrast": 0.8254,
+        "hist_sim": 0.2846,
+        "score": 0.6806
+      },
+      "deep": {
+        "pooled_cosine": 0.7997,
+        "spatial_cosine": 0.6836,
+        "part_vs_bg_cosine": 0.6848,
+        "score": 0.7474,
+        "backbone": "facebook/dinov2-small"
+      }
+    }
+  ]
+}

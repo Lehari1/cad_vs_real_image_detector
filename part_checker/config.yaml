@@ -1,0 +1,90 @@
+# Configuration for CAD-to-Real Part Presence & Location Checker
+
+# Path to dataset root (relative to part_checker/ or absolute)
+data_dir: "../AI_sample_CAD-20261204T163326Z-1-001/AI_sample_CAD"
+output_dir: "outputs"
+ps1_output_dir: "outputs/ps1"
+ps2_output_dir: "outputs/ps2"
+
+# Scoring method: "classical" | "deep" | "ensemble"
+method: "ensemble"
+
+# Mask extraction & anti-aliasing / occlusion filtering
+mask:
+  opening_kernel_size: 3       # Removes 1-px anti-aliasing boundary slivers
+  min_visible_pixels: 100      # Parts below this after opening are flagged OCCLUDED
+  boundary_dilate_px: 3        # Tolerance band around CAD edges
+
+# CAD-to-Real alignment (module: src/alignment.py)
+alignment:
+  mode: "auto"                 # "auto" | "homography" | "ecc" | "none"
+  feature_type: "sift"         # "sift" | "orb"
+  work_scale: 0.25             # Downscale factor for fast registration
+  min_inliers: 12              # Minimum RANSAC inliers to consider homography
+  ransac_reproj_thresh: 5.0
+  max_scale_dev: 0.15          # Max allowed scale deviation from 1.0
+  max_shift_frac: 0.12         # Max corner shift as fraction of image diagonal
+  ecc_iterations: 80
+  ecc_eps: 1.0e-5
+  min_edge_gain: 0.01          # Minimum edge-overlap improvement to accept warp
+
+# Method A: Classical CV scoring (module: src/presence_classical.py)
+classical:
+  weights:
+    edge_recall: 0.45          # CAD structural edges matched in Real image
+    grad_corr: 0.20            # Gradient magnitude correlation / structure similarity
+    ssim: 0.10                 # Luminance-normalized structural similarity
+    fg_contrast: 0.25          # Foreground texture & Lab contrast vs local background
+  present_threshold: 0.48
+
+# Method B: Deep feature scoring (module: src/presence_deep.py)
+deep:
+  model_name: "facebook/dinov2-small"
+  fallback_model_name: "openai/clip-vit-base-patch32"
+  crop_padding_ratio: 0.45     # Context padding around part bbox
+  min_crop_size: 96            # Minimum crop side in pixels before resizing
+  present_threshold: 0.40
+
+# Ensemble scoring (module: src/ensemble.py)
+ensemble:
+  classical_weight: 0.60
+  deep_weight: 0.40
+  present_threshold: 0.49
+
+# Problem Statement 2: Location verification & misplaced-part search (module: src/location_check.py)
+location_check:
+  enabled: true
+  # Size-aware location tolerance: tol_px = clip(alignment_uncertainty_px + relative_size_tol_factor * sqrt(area), min, max)
+  alignment_uncertainty_px: 8.0
+  relative_size_tol_factor: 0.14
+  min_centroid_tol_px: 18.0
+  max_centroid_tol_px: 55.0
+  centroid_tol_px: 25.0         # Used by standalone check_part_location()
+  min_iou: 0.50
+  # Global search & candidate verification outside expected ROI
+  search_scale: 0.25
+  search_template_scales: [0.88, 1.0, 1.12]
+  search_exterior_rim: false     # When false, missing exterior-edge parts report ABSENT rather than matching unrelated rim protrusions
+  min_template_ncc: 0.18
+  candidate_min_edge_recall: 0.50
+  candidate_min_classical: 0.46
+  candidate_min_deep: 0.32
+  candidate_min_area_ratio: 0.35
+  candidate_max_area_ratio: 2.30
+  # Hungarian matching & decision thresholds
+  misplaced_min_score: 0.52
+  uncertain_min_score: 0.42
+  uncertain_local_classical_min: 0.38
+  uncertain_local_ensemble_min: 0.36
+  identity_ambiguity_margin: 0.04
+  # Local rotational correlation, boundary comparison, and surface anomaly detection
+  orientation_tol_deg: 20.0
+  symmetry_iou_thresh: 0.85
+  min_rot_reliable_corr: 0.35
+  min_rot_gain: 0.08
+  rot_search_max_deg: 90
+  rot_search_step_deg: 10
+  min_boundary_corr: 0.12
+  min_boundary_corr_gain: 0.08
+  surface_anomaly_max_dL: 22.0
+  surface_anomaly_max_frac: 0.65
